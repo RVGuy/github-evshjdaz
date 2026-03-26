@@ -1,0 +1,12 @@
+export { default as Home } from './Home';
+export { default as About } from './About';
+export { default as Contact } from './Contact';
+export { default as Services } from './Services';
+export { default as HowItWorks } from './HowItWorks';
+export { default as RequestQuote } from './RequestQuote';
+export { default as FAQ } from './FAQ';
+export { default as Photos } from './Photos';
+export { default as BritishColumbia } from './BritishColumbia';
+export { default as Alberta } from './Alberta';
+export { default as Saskatchewan } from './Saskatchewan';
+export { default as Manitoba } from './Manitoba';
